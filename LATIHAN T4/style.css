@@ -1,0 +1,99 @@
+body {
+  background-color: #eaeaea; /* abu netral */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+.header-title {
+  text-align: center;
+  background-color: #90ee90;
+  color: #000;
+  font-size: 24px;
+  padding: 20px 0;
+  font-weight: bold;
+}
+
+/* Navigasi utama */
+.menu {
+  list-style: none;
+  background-color: #006400;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.menu li {
+  display: inline-block;
+  position: relative;
+}
+
+.menu a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu .active {
+  background-color: #32cd32;
+}
+
+/* Dropdown */
+.dropdown .submenu {
+  display: none;
+  position: absolute;
+  background-color: #333;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  text-align: left;
+  z-index: 100;
+}
+
+.dropdown:hover .submenu {
+  display: block;
+}
+
+.submenu li {
+  display: block;
+}
+
+.submenu a {
+  padding: 8px 15px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.submenu a:hover,
+.submenu a.active {
+  background-color: #7CFC00;
+  color: #000;
+}
+
+/* Konten utama */
+.container {
+  background: white;
+  width: 80%;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.hr {
+  border-top: 1px solid #ccc;
+  margin: 20px 0;
+}
+
+/* Foto profil */
+.profile-img {
+  display: block;
+  margin: 20px auto;
+  max-width: 300px; /* biar nggak gede banget */
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
